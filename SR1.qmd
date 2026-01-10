@@ -2,7 +2,7 @@
 title: "Pre-course self reflection (SR #1)"
 author: "Melannie Moreno Rolón"
 date: 2026-01-09
-format: html
+format: pdf
 ---
 
 ::: {.callout-note}
@@ -13,18 +13,18 @@ format: html
 
   - [ ] **1. Which learning goals from the syllabus are you most excited about?** 
 
-   I am most excited about gaining proficiency in writing code from scratch and being able to interpret and adapt code written by others. One of the most challenging aspects of coding for me has been starting from a blank slate, so developing this skill is particularly important to my growth. Being able to read a peer’s code and understand both the logic and intent behind it will significantly strengthen my overall coding ability.
+    I am most excited about gaining proficiency in writing code from scratch and being able to interpret and adapt code written by others. One of the most challenging aspects of coding for me has been starting from a blank slate, so developing this skill is particularly important to my growth. Being able to read a peer’s code and understand both the logic and intent behind it will significantly strengthen my overall coding ability.
    
-Another learning goal I am excited about is developing the ability to identify which types of visualizations are most appropriate for a given dataset and audience. I feel this skill is particularly applicable when transitioning into the workforce, where effective communication of results is often as important as the analysis itself.
+    Another learning goal I am excited about is developing the ability to identify which types of visualizations are most appropriate for a given dataset and audience. I feel this skill is particularly applicable when transitioning into the workforce, where effective communication of results is often as important as the analysis itself.
 
 
   - [ ] **2. What do you hope to get out of this class?**
 
-   What I hope to gain from this course is greater efficiency in data visualization, particularly learning how to avoid spending excessive time refining visual elements that do not meaningfully improve communication. I also hope to develop the skills needed to determine which visualization approaches are most appropriate depending on the audience and industry context. Overall, I want to leave this course with increased confidence in interpreting results and presenting them clearly and effectively.
+    What I hope to gain from this course is greater efficiency in data visualization, particularly learning how to avoid spending excessive time refining visual elements that do not meaningfully improve communication. I also hope to develop the skills needed to determine which visualization approaches are most appropriate depending on the audience and industry context. Overall, I want to leave this course with increased confidence in interpreting results and presenting them clearly and effectively.
 
   - [ ] **3. How do you plan on accomplishing your learning goals for this course? *Note:* be specific here! Instead of writing, “I will complete homework assignments” or “I will study,” you can make these more specific strategies: “I will create a schedule to map out assignments“ (elaborate on this), “I will use the homework assignments as opportunities to practice X,” I will communicate with classmates to ask for help after trying X,” “I will participate in online learning communities, such as TidyTuesday...” etc.**
 
-   To avoid last-minute work and ensure steady progress throughout the quarter, I will use a structured and intentional approach to time management and skill practice. At the start of each week, I will create a written schedule that maps out deliverables across my capstone project, this course, and my other coursework, blocking specific time windows for focused work on each assignment. When I encounter challenges, I will first attempt to resolve them independently by reviewing lecture materials, documentation, or prior examples. If I remain stuck, I will communicate with classmates through course discussion spaces or study groups to compare approaches and clarify misunderstandings. I will also attend office hours when needed to confirm that my understanding aligns with course expectations. 
+    To avoid last-minute work and ensure steady progress throughout the quarter, I will use a structured and intentional approach to time management and skill practice. At the start of each week, I will create a written schedule that maps out deliverables across my capstone project, this course, and my other coursework, blocking specific time windows for focused work on each assignment. When I encounter challenges, I will first attempt to resolve them independently by reviewing lecture materials, documentation, or prior examples. If I remain stuck, I will communicate with classmates through course discussion spaces or study groups to compare approaches and clarify misunderstandings. I will also attend office hours when needed to confirm that my understanding aligns with course expectations. 
 
 ## (Optional) Help me get to know you better!
 
@@ -46,7 +46,7 @@ Another learning goal I am excited about is developing the ability to identify w
 
   - [ ] **5. How confident do you feel in your data visualization skills? Why?**
 
-  I feel moderately confident in my data visualization skills. I am comfortable creating standard visualizations and understand many best practices, but I am still working on becoming more efficient and intentional in my design choices. This course feels important for helping me strengthen my ability to choose appropriate visualizations quickly and tailor them to specific audiences. 
+    I feel moderately confident in my data visualization skills. I am comfortable creating standard visualizations and understand many best practices, but I am still working on becoming more efficient and intentional in my design choices. This course feels important for helping me strengthen my ability to choose appropriate visualizations quickly and tailor them to specific audiences. 
 
   - [ ] **6. How confident do you feel in your coding skills (primarily R, but feel free to elaborate on any of the languages you’ve used)? Why?** 
 
@@ -70,4 +70,4 @@ Another learning goal I am excited about is developing the ability to identify w
 
   - [ ] **11. What is a piece of media you enjoyed recently (e.g. music, book, movie, meme)?** 
   
-  Recently, I watched the latest episode of Fallout. I am enjoying the world-building and the way the story unfolds across multiple perspectives.
+    Recently, I watched the latest episode of Fallout. I am enjoying the world-building and the way the story unfolds across multiple perspectives.
