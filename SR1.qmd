@@ -1,7 +1,8 @@
 ---
 title: "Pre-course self reflection (SR #1)"
-author: "Your name"
+author: "Melannie Moreno Rolón"
 date: 2026-01-09
+format: html
 ---
 
 ::: {.callout-note}
